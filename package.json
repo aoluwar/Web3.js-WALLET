@@ -1,0 +1,24 @@
+{
+  "name": "web3-wallet",
+  "version": "1.0.0",
+  "description": "A simple web3.js wallet application",
+  "main": "index.js",
+  "scripts": {
+    "start": "lite-server",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "web3",
+    "ethereum",
+    "blockchain",
+    "wallet"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "web3": "^1.8.2"
+  },
+  "devDependencies": {
+    "lite-server": "^2.6.1"
+  }
+}
